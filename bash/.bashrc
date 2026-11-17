@@ -80,6 +80,8 @@ alias vim='nvim'
 
 alias za='zathura'
 
+alias jl='just --list'
+
 # Prompt largely based on https://github.com/spindi/setup/blob/master/bash/prompt.sh
 
 BLACK="\[\e[30m\]"
