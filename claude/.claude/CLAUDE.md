@@ -92,3 +92,5 @@ When asked to draft an issue, pull request or comment, write it to a markdown fi
 
 A `PreToolUse` hook (`~/.claude/hooks/gh-publish-guard.sh`) turns publishing `gh` commands into a permission prompt, so this is enforced rather than remembered.
 Treat a prompt from it as a stop, not a speed bump: if I have not asked you to post, the answer is to show me the draft instead.
+
+Never attach a link to the session log on claude.ai to any Issue or PR.
