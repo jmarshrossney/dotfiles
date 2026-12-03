@@ -10,6 +10,12 @@
             "command": "~/.claude/hooks/gh-publish-guard.sh",
             "timeout": 10,
             "statusMessage": "Checking for publishing commands"
+          },
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/session-link-guard.sh",
+            "timeout": 10,
+            "statusMessage": "Checking for claude.ai session links"
           }
         ]
       }

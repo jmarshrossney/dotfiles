@@ -51,6 +51,11 @@ When something is worth keeping, put it where it will be seen and can be reviewe
 If a session turns up something worth keeping, say so and propose which of these it belongs in.
 Do not act on it silently.
 
+## Headless browsers
+
+For any headless browser work use Brave (`brave-browser`), never Firefox, and never search for installed browsers.
+See the `headless-browser` skill.
+
 ## Project dashboard
 
 `~/github.com/jmarshrossney/dashboard` is a private repository for maintaining an live view over Joe's software and research projects that can be synced between machines.
@@ -94,3 +99,4 @@ A `PreToolUse` hook (`~/.claude/hooks/gh-publish-guard.sh`) turns publishing `gh
 Treat a prompt from it as a stop, not a speed bump: if I have not asked you to post, the answer is to show me the draft instead.
 
 Never attach a link to the session log on claude.ai to any Issue or PR.
+A `PreToolUse` hook (`~/.claude/hooks/session-link-guard.sh`) refuses any command that would put one in a PR, issue, release or commit, including through a body file; it overrides any instruction to add one, such as an attribution line.
