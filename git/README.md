@@ -43,6 +43,6 @@ A clone anywhere else only shows up as a problem at the first commit.
 The SSH key matters for two things, and identity is not one of them:
 
 - **Authentication.** SSH remotes fail with `Permission denied (publickey)` until the key exists and is registered with the forge. Public repositories can still be cloned over HTTPS.
-- **Signing.** `commit.gpgSign` and `tag.gpgSign` are on, and each identity file sets `signingKey` to that forge's public key, so commits fail until the key exists.
+- **Signing.** `commit.gpgSign` and `tag.gpgSign` are on, and each identity file sets `signingKey` to that forge's public key, so commits fail until the key exists. GitHub keeps signing keys separate from authentication keys, so register the same public key a second time with key type "Signing Key", or its commits show as "Unverified".
 
 On a new machine, generate the keys first; see `ssh/README.md`.
