@@ -9,4 +9,14 @@
 set recolor-keephue             "true"
 set selection-clipboard         "clipboard"
 
+# Pixel area (not side length) under which a rendered page is kept as its own
+# thumbnail. Above it, zathura keeps a half-resolution copy from the first
+# render and never updates it, so scrolling shows a blurry image in stale
+# colours (e.g. dark after Ctrl+R). The default of 4M px is smaller than one
+# fit-width page at device scale 2; 64M px covers that with headroom.
+# NOTE: I should be able to remove this once I remember to stop opening
+# my log files (one continuous page) in zathura, and instead in the browser
+# as html.
+set page-thumbnail-size         67108864
+
 include themes/current

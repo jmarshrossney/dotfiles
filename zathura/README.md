@@ -21,6 +21,20 @@ Within a session, `Ctrl+R` inverts the document itself.
 That is `recolor`, and it is the setting that matters for reading a PDF in the dark — the rest is window chrome.
 `recolor-keephue` is on, so coloured figures stay recognisable rather than being flattened to grey.
 
+## Large pages
+
+Zathura renders each page as one image.
+While it re-renders, it shows the page's thumbnail scaled to fit.
+A page whose pixel area is at most `page-thumbnail-size` is its own thumbnail, refreshed on every render.
+A larger page gets a half-resolution copy from its first render that is never updated, so scrolling shows a blurry image in the colours it first rendered with, for example dark after `Ctrl+R`.
+
+The default of 4M px is smaller than one fit-width page at Wayland device scale 2, so `zathurarc` raises it to 64M px.
+Setting it to `0` does not disable thumbnails; zathura treats `0` as the default.
+
+No setting gets past Cairo's limit of 32,767 px per side of an image: beyond it the render fails and the page never draws.
+At zoom 2.4 and scale 2 that is a page of roughly 7,400 pt (2.6 m).
+Typst documents with `height: auto` reach that quickly, so give them page breaks, for example one per log entry.
+
 ## On a new machine
 
 Run the toggle once to create `themes/current`, which is gitignored and so absent from a fresh clone:
