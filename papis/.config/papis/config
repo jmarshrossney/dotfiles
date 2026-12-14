@@ -13,10 +13,10 @@ editor = nvim
 use-git = True
 
 # --- formatter -------------------------------------------------------------
-# The `stopwords` formatter comes from the local papis-stopwords plugin at
-# ~/github.com/jmarshrossney/papis-stopwords, installed with
-# `uv tool install papis --with-editable <that path>`. It is a strict superset
-# of the built-in `python` formatter: every pattern below would work unchanged
+# The `stopwords` formatter comes from the papis-stopwords plugin, installed with
+# `uv tool install papis --with git+https://github.com/jmarshrossney/papis-stopwords`.
+# It is a strict superset of the built-in `python` formatter: every pattern
+# below would work unchanged
 # under `formatter = python`, minus the `N` flag. This is NOT the same as
 # switching to `formatter = jinja2`, which silently breaks the 14 default
 # format patterns papis ships that are not overridden here.
