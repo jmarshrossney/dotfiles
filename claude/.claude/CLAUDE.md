@@ -37,6 +37,11 @@ Tables for anything with repeated fields, numbered lists for genuine sequences, 
 **PR and issue bodies: what changed and why, then whatever a reviewer needs to check.**
 No feature-announcement voice, no emoji headings, no restating the diff line by line.
 
+## Reporting state
+
+Before telling me what is uncommitted, unpushed or left over, check it in the same turn (`git status`, `ls`): I often change things between turns, so what you saw earlier is not evidence.
+If you have not checked, say so.
+
 ## Memory
 
 Never write to the file-based memory directory under `~/.claude/projects/<project>/memory/`.
