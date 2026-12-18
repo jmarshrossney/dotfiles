@@ -1,1 +1,3 @@
-exclude-newer = "1 week"
+# NOTE: trialing removing this since it can mess up contributing to
+# other's projects who don't apply this
+# exclude-newer = "1 week"
